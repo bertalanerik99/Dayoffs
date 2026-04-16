@@ -1,0 +1,190 @@
+{
+  "days": {
+    "1": {
+      "attendance": "",
+      "dutyEvent": "",
+      "standbyEvent": "",
+      "extraEvent": ""
+    },
+    "2": {
+      "attendance": "",
+      "dutyEvent": "",
+      "standbyEvent": "",
+      "extraEvent": ""
+    },
+    "3": {
+      "attendance": "O",
+      "dutyEvent": "",
+      "standbyEvent": "",
+      "extraEvent": ""
+    },
+    "4": {
+      "attendance": "O",
+      "dutyEvent": "",
+      "standbyEvent": "",
+      "extraEvent": ""
+    },
+    "5": {
+      "attendance": "O",
+      "dutyEvent": "",
+      "standbyEvent": "",
+      "extraEvent": ""
+    },
+    "6": {
+      "attendance": "O",
+      "dutyEvent": "",
+      "standbyEvent": "",
+      "extraEvent": ""
+    },
+    "7": {
+      "attendance": "O",
+      "dutyEvent": "",
+      "standbyEvent": "",
+      "extraEvent": ""
+    },
+    "8": {
+      "attendance": "",
+      "dutyEvent": "",
+      "standbyEvent": "",
+      "extraEvent": ""
+    },
+    "9": {
+      "attendance": "",
+      "dutyEvent": "",
+      "standbyEvent": "",
+      "extraEvent": ""
+    },
+    "10": {
+      "attendance": "O",
+      "dutyEvent": "",
+      "standbyEvent": "",
+      "extraEvent": ""
+    },
+    "11": {
+      "attendance": "O",
+      "dutyEvent": "",
+      "standbyEvent": "",
+      "extraEvent": ""
+    },
+    "12": {
+      "attendance": "O",
+      "dutyEvent": "",
+      "standbyEvent": "",
+      "extraEvent": ""
+    },
+    "13": {
+      "attendance": "O",
+      "dutyEvent": "",
+      "standbyEvent": "",
+      "extraEvent": ""
+    },
+    "14": {
+      "attendance": "O",
+      "dutyEvent": "",
+      "standbyEvent": "",
+      "extraEvent": ""
+    },
+    "15": {
+      "attendance": "",
+      "dutyEvent": "",
+      "standbyEvent": "",
+      "extraEvent": ""
+    },
+    "16": {
+      "attendance": "",
+      "dutyEvent": "",
+      "standbyEvent": "",
+      "extraEvent": ""
+    },
+    "17": {
+      "attendance": "S",
+      "dutyEvent": "",
+      "standbyEvent": "",
+      "extraEvent": ""
+    },
+    "18": {
+      "attendance": "OO",
+      "dutyEvent": "",
+      "standbyEvent": "",
+      "extraEvent": ""
+    },
+    "19": {
+      "attendance": "SO",
+      "dutyEvent": "",
+      "standbyEvent": "",
+      "extraEvent": ""
+    },
+    "20": {
+      "attendance": "O",
+      "dutyEvent": "",
+      "standbyEvent": "",
+      "extraEvent": ""
+    },
+    "21": {
+      "attendance": "O",
+      "dutyEvent": "",
+      "standbyEvent": "",
+      "extraEvent": ""
+    },
+    "22": {
+      "attendance": "",
+      "dutyEvent": "",
+      "standbyEvent": "",
+      "extraEvent": ""
+    },
+    "23": {
+      "attendance": "",
+      "dutyEvent": "",
+      "standbyEvent": "",
+      "extraEvent": ""
+    },
+    "24": {
+      "attendance": "O",
+      "dutyEvent": "",
+      "standbyEvent": "",
+      "extraEvent": ""
+    },
+    "25": {
+      "attendance": "HO",
+      "dutyEvent": "",
+      "standbyEvent": "",
+      "extraEvent": ""
+    },
+    "26": {
+      "attendance": "I",
+      "dutyEvent": "",
+      "standbyEvent": "",
+      "extraEvent": ""
+    },
+    "27": {
+      "attendance": "RC",
+      "dutyEvent": "",
+      "standbyEvent": "",
+      "extraEvent": ""
+    },
+    "28": {
+      "attendance": "T",
+      "dutyEvent": "",
+      "standbyEvent": "",
+      "extraEvent": ""
+    },
+    "29": {
+      "attendance": "",
+      "dutyEvent": "",
+      "standbyEvent": "",
+      "extraEvent": ""
+    },
+    "30": {
+      "attendance": "",
+      "dutyEvent": "",
+      "standbyEvent": "",
+      "extraEvent": ""
+    },
+    "31": {
+      "attendance": "",
+      "dutyEvent": "",
+      "standbyEvent": "",
+      "extraEvent": ""
+    }
+  }
+}

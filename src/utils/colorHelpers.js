@@ -1,0 +1,17 @@
+export const colors = {
+  O: "var(--color-blue-100)",
+  HO: "var(--color-green-100)",
+  D1: "var(--color-yellow-100)",
+  D2: "var(--color-silver-100)",
+  D0: "var(--color-indigo-100)",
+  PL: "var(--color-emerald-100)",
+  M: "var(--color-amber-100)",
+  MD: "var(--color-red-100)",
+  T: "var(--color-orange-100)",
+  T4: "var(--color-lime-100)",
+  SO: "var(--color-green-100)",
+  OO: "var(--color-teal-100)",
+  S: "var(--color-cyan-100)",
+  I: "var(--color-rose-100)",
+  RC: "var(--color-slate-100)",
+};
